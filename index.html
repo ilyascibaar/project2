@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="signup-card">
+    <header class="card-header">
+      <h1>Sign Up</h1>
+      <p>Please fill in this form to create an account!</p>
+    </header>
+
+    <form class="signup-form" action="#" method="post">
+      <div class="name-row">
+        <input type="text" name="firstName" placeholder="First Name" aria-label="First Name" required>
+        <input type="text" name="lastName" placeholder="Last Name" aria-label="Last Name" required>
+      </div>
+
+      <input type="email" name="email" placeholder="Email" aria-label="Email" required>
+      <input type="password" name="password" placeholder="Password" aria-label="Password" required>
+      <input type="password" name="confirmPassword" placeholder="Confirm Password" aria-label="Confirm Password" required>
+
+      <label class="terms">
+        <input type="checkbox" name="terms" required>
+        <span>I accept the <a href="#">Terms of Use</a> &amp; <a href="#">Privacy Policy</a></span>
+      </label>
+
+      <button type="submit">Sign Up</button>
+    </form>
+  </main>
+
+  <p class="login-text">Already have an account? <a href="#">Login here.</a></p>
+</body>
+</html>
